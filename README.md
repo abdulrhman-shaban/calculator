@@ -17,7 +17,7 @@ python calculator.py
 Requires Python 3.8+. No external dependencies.
 
 ## Demo
-![demo](demo.gif)
+![demo](demo.png)
 
 ## Example
 ```
